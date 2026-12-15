@@ -41,6 +41,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 			includeGroup "vazkii.patchouli"
 		}
@@ -114,10 +115,10 @@ dependencies {
 		officialMojangMappings()
 		parchment "org.parchmentmc.data:parchment-1.20.1:2023.09.03@zip"
 	}
-	forge "net.minecraftforge:forge:1.20.1-47.4.23"
+	forge "net.minecraftforge:forge:1.20.1-47.4.28"
 
 	// Dependencies
-	modImplementation "thelm.packagedauto:PackagedAuto-1.20.1:3.4.15.46"
+	modImplementation "thelm.packagedauto:PackagedAuto-1.20.1:3.4.15.47"
 	modImplementation "thelm.packagedexcrafting:PackagedExCrafting-1.20.1:3.4.0.20"
 	modImplementation "thelm.packagedexexcrafting:PackagedExExCrafting-1.20.1:1.0.0.6"
 	modImplementation "curse.maven:cucumber-272335:7180783"
